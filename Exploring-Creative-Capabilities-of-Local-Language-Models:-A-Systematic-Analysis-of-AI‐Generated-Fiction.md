@@ -1,5 +1,5 @@
 ## Abstract 
-"Exploring Creative Capabilities of Local Language Models: A Systematic Analysis of AI-Generated Fiction" presents a systematic approach to evaluating local language models' fiction writing capabilities through Python implementations. Using Gemma 2:27B, we tested narrative generation abilities through structured prompting and automated quality control systems.
+We presents a systematic approach to evaluating local language models' fiction writing capabilities through Python implementations. Using Gemma 2:27B, we tested narrative generation abilities through structured prompting and automated quality control systems.
 
 From minimal parameters (Fantasy genre, theme: "Anton falls in love with Garry", 5 chapters), the model produced sophisticated narrative content with impressive metrics. The findings indicate that local LLMs can generate sophisticated narrative content when properly engineered.
 
